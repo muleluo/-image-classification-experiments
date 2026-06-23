@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 数据集（太大，不上传）
+data/
+*.tar.gz
+*.zip
+
+# 模型权重（太大，不上传）
+outputs/checkpoints/*.pth
+outputs/checkpoints/*.pt
+
+# TensorBoard 日志（太大，可选择不上传）
+outputs/logs/
+
+# 实验结果图表（保留，用于展示）
+# outputs/figures/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.log
+*.tmp
